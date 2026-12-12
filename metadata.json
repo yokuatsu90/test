@@ -1,0 +1,6 @@
+{
+  "name": "Astra Velvet: Tactical Chronicles",
+  "description": "A Japanese anime-style tactical grid RPG and tavern gacha adventure inspired by Brown Dust 2, featuring 10 collectible heroines, ultimate cut-in animations, 10 story stages, and an endless abyss mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
